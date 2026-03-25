@@ -1,0 +1,4 @@
+stagehand/node_modules/
+browser-use/node_modules/
+stagehand/.env
+browser-use/.env
